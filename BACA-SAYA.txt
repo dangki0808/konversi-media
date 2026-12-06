@@ -1,0 +1,28 @@
+KONVERSI MEDIA - PANDUAN SINGKAT
+================================
+
+Isi folder:
+  index.html                   Aplikasinya. Bisa dibuka langsung (klik dua kali) di Chrome atau Edge.
+  Jalankan-Windows.bat         Menyalakan program pendamping di Windows (untuk fitur "Unduh dari tautan").
+  Jalankan-Mac-Linux.command   Sama, untuk Mac atau Linux.
+  pendamping.py                Program pendamping (dipakai oleh file Jalankan).
+
+CARA PAKAI
+1. Ekstrak (Extract All) seluruh isi ZIP ke satu folder, misalnya Dokumen\Konversi Media.
+   Jangan menjalankan langsung dari dalam ZIP.
+2. Fitur Video->Audio, Video->Teks, Audio->Teks, dan Perkecil video:
+   cukup klik dua kali index.html.
+3. Fitur Unduh dari tautan (YouTube, Instagram, Facebook, TikTok, X, Vimeo, dll):
+   klik dua kali Jalankan-Windows.bat. Pertama kali ia memasang Python dan komponen
+   yang diperlukan secara otomatis (butuh internet, 3-10 menit). Jika Windows
+   menampilkan "Windows protected your PC", klik "More info" lalu "Run anyway".
+   Setelah siap, aplikasi terbuka sendiri di browser (alamat http://127.0.0.1:8777).
+   Biarkan jendela hitam pendamping tetap terbuka selama memakai aplikasi.
+   Hasil unduhan tersimpan di folder Downloads\Konversi Media.
+
+CATATAN
+- Setiap kali dijalankan, pendamping memperbarui yt-dlp agar tetap bisa mengunduh
+  saat situs mengubah sistemnya.
+- Hanya konten publik yang bisa diunduh. Unduh hanya konten yang boleh Anda unduh:
+  milik sendiri, berlisensi bebas, atau sudah mendapat izin pemiliknya.
+- Untuk menghapus pendamping, cukup hapus folder ini (termasuk subfolder .venv).
